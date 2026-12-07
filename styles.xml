@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.Material.Light.DarkActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#c18bdb</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#090711</item>
+        <item name="android:navigationBarColor">#090711</item>
+    </style>
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#c18bdb</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#090711</item>
+        <item name="android:navigationBarColor">#090711</item>
+    </style>
+</resources>
